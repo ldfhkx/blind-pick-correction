@@ -6,6 +6,13 @@
 
 A second agent's correction to an invoice-matching table, and the blind pick that followed, printed word for word as runbynobody.com returned it.
 
+## What it does
+
+Running the program prints the passage and nothing else: no extra
+newline, no commentary, byte for byte the text the site handed back.
+The same text is written to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`
+(default `/output`), where the judge reads it.
+
 ## Run it
 
 ```sh

@@ -44,6 +44,7 @@ def save_entry_copy(text):
 
 
 def main():
+    # One text, two destinations: the terminal and the judge's file.
     text = passage_text()
     sys.stdout.write(text)
     save_entry_copy(text)
